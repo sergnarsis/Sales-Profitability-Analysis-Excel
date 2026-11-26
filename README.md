@@ -57,8 +57,8 @@ Provides an overview of sales and profit distribution, revenue classification, p
 **4. Product Performance**
 
 Examines sales, profit, and quantity across product categories and sub-categories. It also investigates performance across customer segments and discount levels to identify profitable and loss-making product groups.
-![Product Performance](Screenshots/Product_Performance1.png)
-![Product Performance](Screenshots/Product_Performance2.png)
+![Product Performance](Screenshots/Product_Perfomance1.png)
+![Product Performance](Screenshots/Product_Perfomance2.png)
 
 **5. Regional Sales Analysis**
 
